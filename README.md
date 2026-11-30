@@ -28,9 +28,9 @@ export default {
 ## Description
 
 This plugin transforms "bare" import specifiers to absolute URL specifiers in
-ES modules. The module refered to by the "bare" import specifier will be
+ES modules. The module referred to by the "bare" import specifier will be
 treated as external and its source will not be included in the bundle but
-refered to by URL.
+referred to by URL.
 
 The plugin will attempt to read import map URLs from `eik.json` if present.
 
