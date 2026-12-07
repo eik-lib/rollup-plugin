@@ -1,3 +1,10 @@
+## [5.0.54](https://github.com/eik-lib/rollup-plugin/compare/v5.0.53...v5.0.54) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency undici to v8.14.1 ([#335](https://github.com/eik-lib/rollup-plugin/issues/335)) ([3e76e7c](https://github.com/eik-lib/rollup-plugin/commit/3e76e7c203ebb138dd769454a37ddf03997dbe45))
+
 ## [5.0.53](https://github.com/eik-lib/rollup-plugin/compare/v5.0.52...v5.0.53) (2026-11-30)
 
 
